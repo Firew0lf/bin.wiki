@@ -1,4 +1,4 @@
-To get the arguments given to a program:
+How to get the arguments given to a program:
 ----------------------------------------
 ```args = {...}```
 
